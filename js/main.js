@@ -2,7 +2,6 @@
 (function () {
     "use strict";
 
-    //Marca el link activo en el navbar según la pagina actual
     function marcarNavActivo() {
         var links = document.querySelectorAll("header nav ul li a");
         var paginaActual = window.location.pathname.split("/").pop() || "index.html";
@@ -14,7 +13,6 @@
         });
     }
 
-    // Muestra un mensaje de éxito o error en un formulario
     function mostrarMensaje(idElemento, tipo) {
         var el = document.getElementById(idElemento);
         if (!el) return;
@@ -25,7 +23,6 @@
         }, 4000);
     }
 
-    // Valida que un campo no esté vacío, muestra mensaje de error si falla
     function validarCampo(input, mensajeError) {
         var errorEl = input.parentElement.querySelector(".error-msg");
         if (input.value.trim() === "") {
@@ -39,7 +36,6 @@
         return true;
     }
 
-    // Valida formato de correo electrónico
     function validarEmail(input) {
         var regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         var errorEl = input.parentElement.querySelector(".error-msg");
@@ -54,7 +50,6 @@
         return true;
     }
 
-    // Exponer funciones útiles para otros scripts de paginas específicas
     window.valleArriba = {
         mostrarMensaje: mostrarMensaje,
         validarCampo: validarCampo,

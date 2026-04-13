@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valle Arriba - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <span class="logo">
+                <img src="img/logo.webp" alt="Logo"> Restaurante y Comidas Valle Arriba</span>
+                <input type="checkbox" id="check">
+                <label class="hamburger" for="check">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </label>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu-general.html">Menú General</a></li>
+                <li><a href="desayunos.html">Desayunos</a></li>
+                <li><a href="almuerzos.html">Almuerzos</a></li>
+                <li><a href="cenas.html">Cenas</a></li>
+                <li><a href="recomendados.html">Recomendados</a></li>
+                <li><a href="pedidos.html">Pedidos</a></li>
+                <li><a href="pedido-domicilio.html">Domicilio</a></li>
+                <li><a href="info.html">Info</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="registro.html">Registro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="seccion">
+            <h2>Iniciar Sesión</h2>
+            <p>Ingresa para realizar pedidos y ver tu historial.</p>
+            <br>
+            
+            <div id="mensaje-error" class="mensaje mensaje-error" style="display:none;"></div>
+
+            <form id="login-form">
+                <div class="form-grupo">
+                    <label for="email-login">Correo Electrónico:</label>
+                    <input type="email" id="email-login" name="email" placeholder="Ej. juan@correo.com">
+                    <span class="error-msg"></span>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="password-login">Contraseña:</label>
+                    <input type="password" id="password-login" name="password" placeholder="******">
+                    <span class="error-msg"></span>
+                </div>
+
+                <button type="submit" class="btn">Entrar</button>
+                <p style="margin-top:20px;">¿Aún no tienes cuenta? <a href="registro.html" style="color:#228B22; text-decoration:underline;">Regístrate aquí</a></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Restaurante y Comidas Valle Arriba — Olanchito, Honduras</p>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu-general.html">Menú</a></li>
+            <li><a href="pedido-domicilio.html">Domicilio</a></li>
+            <li><a href="info.html">Info</a></li>
+        </ul>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

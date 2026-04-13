@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -5,11 +7,22 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Lato', sans-serif;
     color: #222;
     background-color: #fff;
     font-size: 16px;
     line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', serif;
+}
+
+main {
+    flex: 1;
 }
 
 a {
@@ -72,29 +85,30 @@ header nav ul li a.activo {
     font-weight: bold;
 }
 
-/*Hero*/
 .hero {
-    background-color: #f0f0f0;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../img/fondo-hero.webp') center/cover no-repeat;
     text-align: center;
-    padding: 50px 20px;
+    padding: 80px 20px;
     border-bottom: 2px solid #228B22;
 }
 
 .hero h1 {
-    font-size: 28px;
+    font-size: 36px;
     margin-bottom: 12px;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
 }
 
 .hero p {
-    font-size: 16px;
-    color: #555;
+    font-size: 18px;
+    color: #eeeeee;
     margin-bottom: 24px;
     max-width: 600px;
     margin-left: auto;
     margin-right: auto;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
 }
 
-/*Botones*/
 .btn {
     display: inline-block;
     background-color: #228B22;
@@ -105,7 +119,7 @@ header nav ul li a.activo {
     margin: 4px;
     border: none;
     cursor: pointer;
-    font-family: Arial, sans-serif;
+    font-family: 'Lato', sans-serif;
 }
 
 .btn:hover {
@@ -128,9 +142,9 @@ header nav ul li a.activo {
     background-color: #8a0018;
 }
 
-/*Para poner las secciones*/
 .seccion {
     padding: 30px;
+    text-align: center;
 }
 
 .seccion h2 {
@@ -140,11 +154,11 @@ header nav ul li a.activo {
     border-bottom: 2px solid #228B22;
 }
 
-/*Tarjetas de las comidas*/
 .platos {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
+    justify-content: center;
 }
 
 .plato {
@@ -175,7 +189,6 @@ header nav ul li a.activo {
     font-size: 15px;
 }
 
-/*Tablas*/
 table {
     width: 100%;
     border-collapse: collapse;
@@ -199,9 +212,10 @@ table tr:nth-child(even) {
     background-color: #f5f5f5;
 }
 
-/*Forms*/
 form {
     max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
 }
 
 .form-grupo {
@@ -223,7 +237,7 @@ form {
     border: 1px solid #ccc;
     border-radius: 4px;
     font-size: 14px;
-    font-family: Arial, sans-serif;
+    font-family: 'Lato', sans-serif;
 }
 
 .form-grupo input:focus,
@@ -240,7 +254,6 @@ form {
     display: none;
 }
 
-/*Mensajes*/
 .mensaje {
     padding: 12px 16px;
     border-radius: 4px;
@@ -261,12 +274,11 @@ form {
     color: #b00020;
 }
 
-/*Footer*/
 footer {
     background-color: #222;
     color: #ccc;
     padding: 20px 30px;
-    margin-top: 40px;
+    margin-top: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -289,6 +301,47 @@ footer ul li a:hover {
     color: white;
 }
 
+
+.orden-item {
+    background-color: #fafafa;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    position: relative;
+    text-align: left;
+}
+
+.orden-item h3 {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #555;
+    border-bottom: 1px dotted #ccc;
+    padding-bottom: 5px;
+}
+
+.btn-quitar-orden {
+    background: none;
+    border: none;
+    color: #b00020;
+    cursor: pointer;
+    font-size: 12px;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    text-decoration: underline;
+}
+
+.total-pedido {
+    font-size: 22px;
+    font-weight: bold;
+    color: #228B22;
+    margin: 20px 0;
+    text-align: right;
+    border-top: 2px solid #228B22;
+    padding-top: 10px;
+}
+
 .hamburger {
     display: none;
 }
@@ -297,7 +350,6 @@ footer ul li a:hover {
     display: none;
 }
 
-/*Parte Responsive*/
 @media (max-width: 768px) {
 
      #check {
@@ -328,8 +380,19 @@ footer ul li a:hover {
     }
 
     header nav {
-        flex-direction: column;
-        align-items: flex-start;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    header .logo {
+        font-size: 15px;
+    }
+
+    .logo img {
+        width: 40px;
+        height: 40px;
     }
 
     header nav ul {
